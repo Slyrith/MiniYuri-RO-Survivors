@@ -2,7 +2,7 @@
 
 # 🌸 MiniYuri — RO Survivors
 
-**v1.0.0**
+**v1.0.4**
 
 A free, unofficial browser-side tool for **RO Survivors**, featuring a simple God Mode toggle and a compact interface.
 
